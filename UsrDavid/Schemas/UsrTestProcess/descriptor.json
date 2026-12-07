@@ -2,7 +2,7 @@
   "Descriptor": {
     "UId": "06eec030-827f-4665-9f81-0963913a4ee6",
     "Name": "UsrTestProcess",
-    "ModifiedOnUtc": "\/Date(1796624818000)\/",
+    "ModifiedOnUtc": "\/Date(1796670684000)\/",
     "ManagerName": "ProcessSchemaManager",
     "Caption": "Test Process",
     "DependsOn": []
