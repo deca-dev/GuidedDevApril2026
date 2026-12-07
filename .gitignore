@@ -1,0 +1,10 @@
+*
+!UsrDavid/
+!UsrDavid/**
+!.gitignore
+
+.vs
+Release
+Debug
+obj
+[Bb]in

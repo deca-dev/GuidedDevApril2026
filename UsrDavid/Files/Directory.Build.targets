@@ -1,0 +1,19 @@
+<Project>
+	<ItemGroup Condition="'$(PkgPath)' != ''">
+		<Compile Remove="$(PkgPath)/UsrDavid/Assemblies/**" />
+		<Compile Remove="$(PkgPath)/UsrDavid/Data/**" />
+		<Compile Remove="$(PkgPath)/UsrDavid/SqlScripts/**" />
+		<Compile Remove="$(PkgPath)/UsrDavid/Schemas\**" />
+		<Compile Remove="$(PkgPath)/UsrDavid/Resources/**" />
+		<EmbeddedResource Remove="$(PkgPath)/UsrDavid/Assemblies/**" />
+		<EmbeddedResource Remove="$(PkgPath)/UsrDavid/Data/**" />
+		<EmbeddedResource Remove="$(PkgPath)/UsrDavid/SqlScripts/**" />
+		<EmbeddedResource Remove="$(PkgPath)/UsrDavid/Schemas/**" />
+		<EmbeddedResource Remove="$(PkgPath)/UsrDavid/Resources/**" />
+		<None Remove="$(PkgPath)/UsrDavid/Assemblies/**" />
+		<None Remove="$(PkgPath)/UsrDavid/Data/**" />
+		<None Remove="$(PkgPath)/UsrDavid/SqlScripts/**" />
+		<None Remove="$(PkgPath)/UsrDavid/Schemas/**" />
+		<None Remove="$(PkgPath)/UsrDavid/Resources/**" />
+  </ItemGroup>
+</Project>
